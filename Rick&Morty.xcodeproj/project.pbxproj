@@ -7,16 +7,16 @@
 	objects = {
 
 /* Begin PBXFileReference section */
-		FBC55FCB2EAB7D540029449C /* PruebaApi.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PruebaApi.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		FBC55FCB2EAB7D540029449C /* Rick&Morty.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Rick&Morty.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		FBC55FDD2EAB7D550029449C /* Exceptions for "PruebaApi" folder in "PruebaApi" target */ = {
+		FBC55FDD2EAB7D550029449C /* Exceptions for "PruebaApi" folder in "Rick&Morty" target */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
 				Info.plist,
 			);
-			target = FBC55FCA2EAB7D540029449C /* PruebaApi */;
+			target = FBC55FCA2EAB7D540029449C /* Rick&Morty */;
 		};
 /* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
@@ -24,7 +24,7 @@
 		FBC55FCD2EAB7D540029449C /* PruebaApi */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			exceptions = (
-				FBC55FDD2EAB7D550029449C /* Exceptions for "PruebaApi" folder in "PruebaApi" target */,
+				FBC55FDD2EAB7D550029449C /* Exceptions for "PruebaApi" folder in "Rick&Morty" target */,
 			);
 			path = PruebaApi;
 			sourceTree = "<group>";
@@ -53,7 +53,7 @@
 		FBC55FCC2EAB7D540029449C /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				FBC55FCB2EAB7D540029449C /* PruebaApi.app */,
+				FBC55FCB2EAB7D540029449C /* Rick&Morty.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -61,9 +61,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		FBC55FCA2EAB7D540029449C /* PruebaApi */ = {
+		FBC55FCA2EAB7D540029449C /* Rick&Morty */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = FBC55FDE2EAB7D550029449C /* Build configuration list for PBXNativeTarget "PruebaApi" */;
+			buildConfigurationList = FBC55FDE2EAB7D550029449C /* Build configuration list for PBXNativeTarget "Rick&Morty" */;
 			buildPhases = (
 				FBC55FC72EAB7D540029449C /* Sources */,
 				FBC55FC82EAB7D540029449C /* Frameworks */,
@@ -76,11 +76,11 @@
 			fileSystemSynchronizedGroups = (
 				FBC55FCD2EAB7D540029449C /* PruebaApi */,
 			);
-			name = PruebaApi;
+			name = "Rick&Morty";
 			packageProductDependencies = (
 			);
 			productName = PruebaApi;
-			productReference = FBC55FCB2EAB7D540029449C /* PruebaApi.app */;
+			productReference = FBC55FCB2EAB7D540029449C /* Rick&Morty.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -98,7 +98,7 @@
 					};
 				};
 			};
-			buildConfigurationList = FBC55FC62EAB7D540029449C /* Build configuration list for PBXProject "PruebaApi" */;
+			buildConfigurationList = FBC55FC62EAB7D540029449C /* Build configuration list for PBXProject "Rick&Morty" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -112,7 +112,7 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				FBC55FCA2EAB7D540029449C /* PruebaApi */,
+				FBC55FCA2EAB7D540029449C /* Rick&Morty */,
 			);
 		};
 /* End PBXProject section */
@@ -314,7 +314,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		FBC55FC62EAB7D540029449C /* Build configuration list for PBXProject "PruebaApi" */ = {
+		FBC55FC62EAB7D540029449C /* Build configuration list for PBXProject "Rick&Morty" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				FBC55FE12EAB7D550029449C /* Debug */,
@@ -323,7 +323,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		FBC55FDE2EAB7D550029449C /* Build configuration list for PBXNativeTarget "PruebaApi" */ = {
+		FBC55FDE2EAB7D550029449C /* Build configuration list for PBXNativeTarget "Rick&Morty" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				FBC55FDF2EAB7D550029449C /* Debug */,
